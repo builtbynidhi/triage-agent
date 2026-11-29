@@ -79,7 +79,7 @@ jobs:
             echo
             echo "Full report: the \`eval-report\` artifact of this run."
           } > pr-comment.md
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: eval-report
