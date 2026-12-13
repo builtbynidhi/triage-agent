@@ -5,12 +5,12 @@
   "type": "module",
   "dependencies": {
     "@modelcontextprotocol/node": "^2.1.2",
-    "@modelcontextprotocol/server": "^2.4.0",
+    "@modelcontextprotocol/server": "^2.5.0",
     "@triage/data": "workspace:*",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@modelcontextprotocol/client": "^2.4.0"
+    "@modelcontextprotocol/client": "^2.5.0"
   },
   "exports": {
     ".": "./src/index.ts"
